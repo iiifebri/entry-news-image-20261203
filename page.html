@@ -38,7 +38,7 @@
   .top { height:200px; margin-top:2px; display:flex; gap:12px; }
   .lead { width:612px; flex:none; background:#FCF7E8; border:1px solid #D8CDB2;
     display:flex; overflow:hidden; }
-  .lead-txt { width:400px; flex:none; padding:4px 9px; }
+  .lead-txt { width:400px; flex:none; padding:2px 9px; }
   .lead-art { flex:1; position:relative; overflow:hidden; }
   .lead-art svg { width:100%; height:100%; display:block; }
   .lkrow { display:flex; align-items:center; gap:6px; height:14px; }
@@ -75,8 +75,8 @@
   .card { width:247px; height:108px; background:#FCF7E8; border:1px solid #D8CDB2;
     overflow:hidden; position:relative; }
   .card .art { position:relative; height:40px; overflow:hidden; }
-  .card.c2 .art { height:24px; }
-  .card.c3 .art { height:32px; }
+  .card.c2 .art { height:20px; }
+  .card.c3 .art { height:26px; }
   .card .art svg { width:100%; height:100%; display:block; }
   .card .art .numc { position:absolute; top:5px; left:5px; }
   .card .art .pill { position:absolute; top:5px; right:5px; }
@@ -87,6 +87,7 @@
     font-family:'Noto Serif Display', serif; font-weight:900; font-size:20px;
     line-height:20px; color:#fff; text-shadow:0 1px 2px rgba(0,0,0,.5); }
   .card .art .badge.mid { right:auto; left:50%; transform:translateX(-50%); }
+  .card .art .badge.mid-r { right:auto; left:62%; transform:translateX(-50%); }
   .card .art .badge.sm { font-size:16px; line-height:16px; }
   .card .art .badge.dark { color:#1A1712; text-shadow:0 1px 2px rgba(255,255,255,.6); }
   .card .body { padding:3px 6px 2px; }
@@ -97,15 +98,16 @@
   .cdeck.one { height:11px; }
   .cwhy { font-size:9px; font-style:italic; line-height:9.5px; height:19px;
     overflow:hidden; margin-top:2px; }
+  .cwhy.one { height:9.5px; }
   .csrc { font-size:8px; line-height:8px; height:8px; color:#6B6355;
     margin-top:2px; white-space:nowrap; overflow:hidden; }
 
   /* Briefs 14-47: 3 columns */
-  .briefs { height:128px; margin-top:2px; }
+  .briefs { height:118px; margin-top:2px; }
   .btitle { font-size:11px; font-weight:700; letter-spacing:1px; height:13px; }
   .bcols { display:flex; gap:12px; margin-top:1px; }
-  .bcol { flex:1; }
-  .brief { font-size:10px; line-height:9.5px; height:9.5px; white-space:nowrap;
+  .bcol { flex:1; min-width:0; overflow:hidden; }
+  .brief { font-size:9.5px; line-height:8.6px; height:8.6px; white-space:nowrap;
     overflow:hidden; text-overflow:ellipsis; }
   .brief .s { color:#6B6355; }
 
@@ -119,11 +121,11 @@
   .ucell .x { color:#D8DEEA; font-size:9.5px; line-height:10px; margin-top:1px; }
 
   /* DATE CHECK: red-bordered box, verbatim research text, 2 columns */
-  .dc { height:128px; margin-top:2px; border:2px solid #B3271E; padding:3px 8px 2px; }
+  .dc { height:138px; margin-top:2px; border:2px solid #B3271E; padding:3px 8px 2px; }
   .dc h2 { font-size:11px; font-weight:700; letter-spacing:.5px; color:#B3271E;
     line-height:12px; }
-  .dc .cols { height:105px; columns:2; column-gap:12px; column-fill:balance;
-    font-size:8px; line-height:9.5px; margin-top:2px; overflow:hidden; }
+  .dc .cols { height:117px; columns:2; column-gap:12px; column-fill:balance;
+    font-size:8px; line-height:8.5px; margin-top:2px; overflow:hidden; }
   .dc .cols b { color:#B3271E; }
 
   /* Footer: sources + HOW SURE legend */
@@ -151,8 +153,8 @@
         <div class="lkrow"><span class="numc">1</span><span class="pill conf">CONFIRMED</span><span class="region">MIDDLE EAST</span></div>
         <div class="ltitle">Houthi missile debris hits Riyadh office tower</div>
         <div class="ldeck">Intercepted Houthi cruise-missile debris fell on an office tower in Riyadh&rsquo;s Olaya district at about 02:00 local time, shattering upper-floor windows. Two Saudis and two Egyptians were hurt. The second tower strike in nine days.</div>
-        <div class="ldata">02:00 RIYADH &middot; OLAYA DISTRICT, FAISALIAH TOWER &middot; 2 SAUDIS + 2 EGYPTIANS HURT</div>
-        <div class="lwhy"><b>WHY IT MATTERS</b> Yemen&rsquo;s war is now hitting the commercial heart of the Saudi capital &mdash; days after the Hormuz blockade pushed Brent to $95.50.</div>
+        <div class="ldata">02:00 RIYADH &middot; OLAYA DISTRICT &middot; 2 SAUDIS + 2 EGYPTIANS HURT</div>
+        <div class="lwhy"><b>WHY IT MATTERS</b> Yemen&rsquo;s war now hits Riyadh&rsquo;s commercial heart &mdash; days after the Hormuz blockade pushed Brent to $95.50.</div>
         <div class="lsrc">Reuters &middot; Saudi Civil Defence</div>
       </div>
       <div class="lead-art"><svg viewBox="0 0 210 200" preserveAspectRatio="xMidYMid slice">
@@ -194,11 +196,11 @@
           <circle cx="342" cy="76" r="7" fill="#1A1712" stroke="#F7EFDB" stroke-width="1.5"/><text x="342" y="76" font-size="8">2</text>
           <circle cx="174" cy="62" r="7" fill="#1A1712" stroke="#F7EFDB" stroke-width="1.5"/><text x="174" y="62" font-size="8">3</text>
           <circle cx="294" cy="70" r="7" fill="#1A1712" stroke="#F7EFDB" stroke-width="1.5"/><text x="294" y="70" font-size="8">4</text>
-          <circle cx="225" cy="32" r="7" fill="#1A1712" stroke="#F7EFDB" stroke-width="1.5"/><text x="225" y="32" font-size="8">5</text>
+          <circle cx="218" cy="36" r="7" fill="#1A1712" stroke="#F7EFDB" stroke-width="1.5"/><text x="218" y="36" font-size="8">5</text>
           <circle cx="316" cy="41" r="7" fill="#1A1712" stroke="#F7EFDB" stroke-width="1.5"/><text x="316" y="41" font-size="8">7</text>
           <circle cx="110" cy="42" r="7" fill="#1A1712" stroke="#F7EFDB" stroke-width="1.5"/><text x="110" y="42" font-size="8">8</text>
           <circle cx="186" cy="44" r="7" fill="#1A1712" stroke="#F7EFDB" stroke-width="1.5"/><text x="186" y="44" font-size="8">9</text>
-          <circle cx="232" cy="28" r="7" fill="#1A1712" stroke="#F7EFDB" stroke-width="1.5"/><text x="232" y="28" font-size="7">10</text>
+          <circle cx="240" cy="24" r="7" fill="#1A1712" stroke="#F7EFDB" stroke-width="1.5"/><text x="240" y="24" font-size="7">10</text>
           <circle cx="274" cy="50" r="7" fill="#1A1712" stroke="#F7EFDB" stroke-width="1.5"/><text x="274" y="50" font-size="7">11</text>
           <circle cx="353" cy="91" r="7" fill="#1A1712" stroke="#F7EFDB" stroke-width="1.5"/><text x="353" y="91" font-size="7">12</text>
           <circle cx="199" cy="36" r="7" fill="#1A1712" stroke="#F7EFDB" stroke-width="1.5"/><text x="199" y="36" font-size="7">13</text>
@@ -213,12 +215,12 @@
       <div class="body">
         <div class="ctitle">Papua riots death toll rises to 10</div>
         <div class="cdeck">Four more killed in Nduga; unrest spreads across Wamena, Sorong and Jayapura.</div>
-        <div class="cwhy">Worst unrest in Papua this year &mdash; sparked by an unverified rumour 18 students died in Sulawesi.</div>
+        <div class="cwhy one">Worst unrest in Papua this year.</div>
         <div class="csrc">Reuters &middot; Unverified claim 17 dead; official toll: 10.</div>
       </div>
     </div>
     <div class="card c3">
-      <div class="art"><svg viewBox="0 0 247 32" preserveAspectRatio="xMidYMid slice"><rect width="247" height="32" fill="#1F3350"/><circle cx="42" cy="16" r="11" fill="#3A7BD5"/><path d="M36,12 q6,-4 10,1 q-4,5 -10,1 Z" fill="#7A9B6E"/><path d="M52,16 Q120,2 200,12" stroke="#F7EFDB" stroke-width="1.2" fill="none" stroke-dasharray="3 3"/><rect x="148" y="6" width="10" height="5" fill="#F7EFDB"/><rect x="142" y="7" width="6" height="3" fill="#B3271E"/><rect x="158" y="7" width="6" height="3" fill="#B3271E"/><circle cx="222" cy="13" r="8" fill="#C9A86A"/><rect x="212" y="11" width="20" height="2" fill="#8A6D1B"/></svg><span class="numc">3</span><span class="pill sch">SCHEDULED</span><span class="areg">SPACE / SCIENCE</span><span class="badge mid sm">15:14 EST</span></div>
+      <div class="art"><svg viewBox="0 0 247 32" preserveAspectRatio="xMidYMid slice"><rect width="247" height="32" fill="#1F3350"/><circle cx="42" cy="16" r="11" fill="#3A7BD5"/><path d="M36,12 q6,-4 10,1 q-4,5 -10,1 Z" fill="#7A9B6E"/><path d="M52,16 Q120,2 200,12" stroke="#F7EFDB" stroke-width="1.2" fill="none" stroke-dasharray="3 3"/><rect x="148" y="6" width="10" height="5" fill="#F7EFDB"/><rect x="142" y="7" width="6" height="3" fill="#B3271E"/><rect x="158" y="7" width="6" height="3" fill="#B3271E"/><circle cx="222" cy="13" r="8" fill="#C9A86A"/><rect x="212" y="11" width="20" height="2" fill="#8A6D1B"/></svg><span class="numc">3</span><span class="pill sch">SCHEDULED</span><span class="areg">SPACE / SCIENCE</span><span class="badge mid-r sm">15:14 EST</span></div>
       <div class="body">
         <div class="ctitle">NASA&rsquo;s Europa Clipper swings past Earth today</div>
         <div class="cdeck one">1,950&ndash;2,133 miles from Earth, at 15:14 EST.</div>
@@ -230,7 +232,7 @@
       <div class="art"><svg viewBox="0 0 247 40" preserveAspectRatio="xMidYMid slice"><rect width="247" height="40" fill="#5B7A99"/><path d="M0,30 Q20,24 40,30 T80,30 T120,30 T160,30 T200,30 T247,30 L247,40 L0,40 Z" fill="#D8DEEA"/><rect x="96" y="14" width="34" height="18" fill="#8C564B"/><path d="M92,16 L113,4 L134,16 Z" fill="#5A3226"/><path d="M30,6 l-3,6 M60,4 l-3,6 M190,6 l-3,6 M220,4 l-3,6" stroke="#D8DEEA" stroke-width="1.2"/></svg><span class="numc">4</span><span class="pill dev">DEVELOPING</span><span class="areg">ASIA-PACIFIC</span><span class="badge">811</span></div>
       <div class="body">
         <div class="ctitle">Indonesia floods: 811 dead, 623 missing</div>
-        <div class="cdeck">Floods and landslides in Aceh and Sumatra. Reported Dec 3 (data as of Wednesday, 2 Dec).</div>
+        <div class="cdeck">In Aceh and Sumatra. Reported Dec 3 (data as of Wed, 2 Dec).</div>
         <div class="csrc">BNPB via Xinhua</div>
       </div>
     </div>
@@ -246,7 +248,7 @@
       <div class="art"><svg viewBox="0 0 247 40" preserveAspectRatio="xMidYMid slice"><rect width="247" height="40" fill="#F0E6C8"/><path d="M40,28 L52,12 L64,28 L57,28 L57,36 L47,36 L47,28 Z" fill="#1E6B3A"/><path d="M110,28 L122,12 L134,28 L127,28 L127,36 L117,36 L117,28 Z" fill="#8A6D1B"/><path d="M180,12 L192,28 L204,12 L197,12 L197,4 L187,4 L187,12 Z" fill="#B3271E"/></svg><span class="numc">6</span><span class="pill conf">CONFIRMED</span><span class="areg">MARKETS</span><span class="badge dark">$95.50</span></div>
       <div class="body">
         <div class="ctitle">Brent $95.50, gold $3,692, Bitcoin under $60,000</div>
-        <div class="cdeck">Brent climbs on Hormuz attacks; gold +1.78%; Bitcoin $59,650. Wednesday&rsquo;s close, reported Dec 3.</div>
+        <div class="cdeck">Brent climbs on Hormuz attacks; gold +1.78%; Bitcoin $59,650. Wednesday&rsquo;s close.</div>
         <div class="csrc">Market summary, 3 Dec</div>
       </div>
     </div>
@@ -259,10 +261,10 @@
       </div>
     </div>
     <div class="card">
-      <div class="art"><svg viewBox="0 0 247 40" preserveAspectRatio="xMidYMid slice"><rect width="247" height="40" fill="#1F3350"/><path d="M30,36 L30,22 Q30,12 52,10 Q74,12 74,22 L74,36 Z" fill="#F7EFDB"/><circle cx="52" cy="10" r="5" fill="#F7EFDB"/><rect x="22" y="36" width="60" height="4" fill="#F7EFDB"/><rect x="150" y="10" width="26" height="20" fill="#1E6B3A"/><rect x="157" y="17" width="12" height="6" fill="#F7EFDB"/><path d="M150,16 h-6 M150,24 h-6 M176,16 h6 M176,24 h6 M158,10 v-6 M168,10 v-6 M158,30 v6 M168,30 v6" stroke="#F7EFDB" stroke-width="1.5"/></svg><span class="numc">8</span><span class="pill sch">SCHEDULED</span><span class="areg">TECH / USA</span><span class="badge sm">TODAY</span></div>
+      <div class="art"><svg viewBox="0 0 247 40" preserveAspectRatio="xMidYMid slice"><rect width="247" height="40" fill="#1F3350"/><path d="M30,36 L30,22 Q30,12 52,10 Q74,12 74,22 L74,36 Z" fill="#F7EFDB"/><circle cx="52" cy="10" r="5" fill="#F7EFDB"/><rect x="22" y="36" width="60" height="4" fill="#F7EFDB"/><rect x="150" y="10" width="26" height="20" fill="#1E6B3A"/><rect x="157" y="17" width="12" height="6" fill="#F7EFDB"/><path d="M150,16 h-6 M150,24 h-6 M176,16 h3 M176,24 h3 M158,10 v-6 M168,10 v-6 M158,30 v6 M168,30 v6" stroke="#F7EFDB" stroke-width="1.5"/></svg><span class="numc">8</span><span class="pill sch">SCHEDULED</span><span class="areg">TECH / USA</span><span class="badge sm">TODAY</span></div>
       <div class="body">
         <div class="ctitle">Nvidia chief Huang faces Senate hearing today</div>
-        <div class="cdeck">Huang questioned on AI-chip diversion to China; Lutnick also due. Hearing scheduled today.</div>
+        <div class="cdeck">Huang questioned on AI-chip diversion to China; Lutnick also due. Hearing today.</div>
         <div class="csrc">Senate schedule via market outlook</div>
       </div>
     </div>
@@ -275,7 +277,7 @@
       </div>
     </div>
     <div class="card">
-      <div class="art"><svg viewBox="0 0 247 40" preserveAspectRatio="xMidYMid slice"><rect width="247" height="40" fill="#8A6D1B"/><rect x="40" y="26" width="18" height="14" fill="#F5C542"/><rect x="66" y="20" width="18" height="20" fill="#F5C542"/><rect x="92" y="12" width="18" height="28" fill="#F5C542"/><circle cx="170" cy="30" r="9" fill="#F5C542"/><circle cx="190" cy="30" r="9" fill="#E8C96A"/><circle cx="180" cy="22" r="9" fill="#F5C542"/></svg><span class="numc">10</span><span class="pill conf">CONFIRMED</span><span class="areg">EUROPE / RUSSIA</span><span class="badge sm">$609B</span></div>
+      <div class="art"><svg viewBox="0 0 247 40" preserveAspectRatio="xMidYMid slice"><rect width="247" height="40" fill="#8A6D1B"/><rect x="40" y="26" width="18" height="14" fill="#F5C542"/><rect x="66" y="20" width="18" height="20" fill="#F5C542"/><rect x="92" y="12" width="18" height="28" fill="#F5C542"/><circle cx="155" cy="30" r="9" fill="#F5C542"/><circle cx="175" cy="30" r="9" fill="#E8C96A"/><circle cx="165" cy="22" r="9" fill="#F5C542"/></svg><span class="numc">10</span><span class="pill conf">CONFIRMED</span><span class="areg">EUROPE / RUSSIA</span><span class="badge sm">$609B</span></div>
       <div class="body">
         <div class="ctitle">Putin approves record $609 billion defence spending</div>
         <div class="cdeck">Record defence budget signed amid tax rises.</div>
@@ -283,10 +285,10 @@
       </div>
     </div>
     <div class="card">
-      <div class="art"><svg viewBox="0 0 247 40" preserveAspectRatio="xMidYMid slice"><rect width="247" height="40" fill="#C96A12"/><rect x="80" y="18" width="90" height="22" fill="#FCF7E8"/><path d="M110,18 Q125,2 140,18 Z" fill="#FCF7E8"/><path d="M92,22 v14 M110,22 v14 M128,22 v14 M146,22 v14" stroke="#C96A12" stroke-width="2"/><rect x="0" y="34" width="247" height="6" fill="#B3271E"/></svg><span class="numc">11</span><span class="pill conf">CONFIRMED</span><span class="areg">INDIA</span><span class="badge dark">&frac23;</span></div>
+      <div class="art"><svg viewBox="0 0 247 40" preserveAspectRatio="xMidYMid slice"><rect width="247" height="40" fill="#C96A12"/><rect x="80" y="18" width="90" height="22" fill="#FCF7E8"/><path d="M110,18 Q125,2 140,18 Z" fill="#FCF7E8"/><path d="M92,22 v14 M110,22 v14 M128,22 v14 M146,22 v14" stroke="#C96A12" stroke-width="2"/><rect x="0" y="34" width="247" height="6" fill="#B3271E"/></svg><span class="numc">11</span><span class="pill conf">CONFIRMED</span><span class="areg">INDIA</span><span class="badge dark sm">&frac23;</span></div>
       <div class="body">
         <div class="ctitle">Lok Sabha passes Women&rsquo;s Reservation Bill</div>
-        <div class="cdeck">Lower house passes the Constitution (132nd Amendment) Bill 2026 with a two-thirds majority.</div>
+        <div class="cdeck">Passes Constitution (132nd Amendment) Bill 2026, two-thirds majority.</div>
         <div class="csrc">Lok Sabha, 3 Dec</div>
       </div>
     </div>
@@ -294,7 +296,7 @@
       <div class="art"><svg viewBox="0 0 247 40" preserveAspectRatio="xMidYMid slice"><rect width="247" height="40" fill="#5B7A99"/><polyline points="20,20 40,20 48,8 56,32 64,14 72,26 80,20 120,20 128,10 136,30 144,20 200,20" stroke="#F7EFDB" stroke-width="1.5" fill="none"/><path d="M0,34 Q60,28 120,34 T247,34 L247,40 L0,40 Z" fill="#E3D9BE"/></svg><span class="numc">12</span><span class="pill conf">CONFIRMED</span><span class="areg">ASIA-PACIFIC</span><span class="badge sm">M5.3</span></div>
       <div class="body">
         <div class="ctitle">M5.3 quake off Queensland, felt for hundreds of km</div>
-        <div class="cdeck">Quake off Seaforth, 02:21 UTC, depth 5 km; felt Townsville to Rockhampton. No tsunami threat.</div>
+        <div class="cdeck">Off Seaforth, 02:21 UTC, depth 5 km; felt Townsville to Rockhampton. No tsunami threat.</div>
         <div class="csrc">Geoscience Australia</div>
       </div>
     </div>
@@ -302,7 +304,7 @@
       <div class="art"><svg viewBox="0 0 247 40" preserveAspectRatio="xMidYMid slice"><defs><pattern id="cb" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#F7EFDB"/><rect x="8" y="8" width="8" height="8" fill="#F7EFDB"/></pattern></defs><rect width="247" height="40" fill="#1A1712"/><rect x="20" y="4" width="64" height="32" fill="url(#cb)"/><path d="M150,30 L154,12 L158,20 L162,8 L166,20 L170,12 L174,30 Z" fill="#F7EFDB"/><rect x="148" y="30" width="28" height="4" fill="#F7EFDB"/><rect x="160" y="2" width="4" height="8" fill="#F7EFDB"/><rect x="157" y="4" width="10" height="4" fill="#F7EFDB"/></svg><span class="numc">13</span><span class="pill sch">SCHEDULED</span><span class="areg">SPORT</span><span class="badge sm">4.5&ndash;2.5</span></div>
       <div class="body">
         <div class="ctitle">World Chess Championship: Game 8 today</div>
-        <div class="cdeck">Gukesh has White in Geneva, 9 AM ET / 15:00 CET. Sindarov leads 4.5&ndash;2.5 after Game 7 draw.</div>
+        <div class="cdeck">Gukesh has White in Geneva, 9 AM ET. Sindarov leads 4.5&ndash;2.5 after Game 7 draw.</div>
         <div class="csrc">Chess.com &middot; Lichess</div>
       </div>
     </div>
@@ -311,43 +313,43 @@
     <div class="btitle">MORE FROM DECEMBER 3</div>
     <div class="bcols">
       <div class="bcol">
-        <div class="brief"><b>14.</b> Israel coalition deadlock: Bennett won&rsquo;t back Eisenkot cabinet <span class="s">&mdash; World feed</span></div>
-        <div class="brief"><b>15.</b> US seeks temporary humanitarian ceasefire in Sudan; UAE exits Quartet <span class="s">&mdash; World feed</span></div>
+        <div class="brief"><b>14.</b> Israel deadlock: Bennett won&rsquo;t back Eisenkot <span class="s">&mdash; World feed</span></div>
+        <div class="brief"><b>15.</b> US seeks Sudan ceasefire; UAE exits Quartet <span class="s">&mdash; World feed</span></div>
         <div class="brief"><b>16.</b> NATO allies at odds over US plan on Ukraine <span class="s">&mdash; World feed</span></div>
-        <div class="brief"><b>17.</b> Trump clears Syria to receive US military assistance <span class="s">&mdash; Reuters</span></div>
-        <div class="brief"><b>18.</b> France arrests and expels two Russians over drone flight <span class="s">&mdash; World feed</span></div>
-        <div class="brief"><b>19.</b> UN warns Yemen has fallen into &lsquo;a threatening downward spiral&rsquo; <span class="s">&mdash; UN</span></div>
-        <div class="brief"><b>20.</b> French PM moves to pass budget without a vote <span class="s">&mdash; World feed</span></div>
-        <div class="brief"><b>21.</b> Paraguay&rsquo;s first lady arrested after bank collapse <span class="s">&mdash; World feed</span></div>
-        <div class="brief"><b>22.</b> Peruvian presidential candidate survives shooting <span class="s">&mdash; Miami News Herald</span></div>
+        <div class="brief"><b>17.</b> Trump clears Syria for US military aid <span class="s">&mdash; Reuters</span></div>
+        <div class="brief"><b>18.</b> France arrests, expels 2 Russians over drones <span class="s">&mdash; World feed</span></div>
+        <div class="brief"><b>19.</b> UN: Yemen in &lsquo;a threatening downward spiral&rsquo; <span class="s">&mdash; UN</span></div>
+        <div class="brief"><b>20.</b> French PM to pass budget without a vote <span class="s">&mdash; World feed</span></div>
+        <div class="brief"><b>21.</b> Paraguay first lady arrested after bank crash <span class="s">&mdash; World feed</span></div>
+        <div class="brief"><b>22.</b> Peru presidential candidate survives shooting <span class="s">&mdash; Miami News Herald</span></div>
         <div class="brief"><b>23.</b> Pentagon confirms China tested a space weapon <span class="s">&mdash; Pentagon</span></div>
-        <div class="brief"><b>24.</b> Saudi Arabia and Oman sign defence-cooperation agreement <span class="s">&mdash; Current affairs</span></div>
-        <div class="brief"><b>25.</b> Rupee falls to 92.97 vs dollar; Sensex 83,630.69 <span class="s">&mdash; Hindu BusinessLine</span></div>
+        <div class="brief"><b>24.</b> Saudi Arabia, Oman sign defence pact <span class="s">&mdash; Current affairs</span></div>
+        <div class="brief"><b>25.</b> Rupee falls to 92.97; Sensex 83,630 <span class="s">&mdash; Hindu BusinessLine</span></div>
       </div>
       <div class="bcol">
-        <div class="brief"><b>26.</b> Accenture and Jio launch $480M joint enterprise AI venture <span class="s">&mdash; Hindu BusinessLine</span></div>
+        <div class="brief"><b>26.</b> Accenture, Jio launch $480M AI venture <span class="s">&mdash; Hindu BusinessLine</span></div>
         <div class="brief"><b>27.</b> US jobless claims + ISM services due today <span class="s">&mdash; Market outlook</span></div>
-        <div class="brief"><b>28.</b> India nationwide bank strike Dec 3 over IDBI privatisation <span class="s">&mdash; Utkal Press</span></div>
+        <div class="brief"><b>28.</b> India nationwide bank strike over IDBI sale <span class="s">&mdash; Utkal Press</span></div>
         <div class="brief"><b>29.</b> OpenAI brings Dots agent to ChatGPT Plus ($20/mo) <span class="s">&mdash; AI news</span></div>
         <div class="brief"><b>30.</b> Google adds Favorites to Search and Discover <span class="s">&mdash; AI news</span></div>
         <div class="brief"><b>31.</b> OpenAI expected to burn $45 billion in cash in 2026 <span class="s">&mdash; AI news</span></div>
         <div class="brief"><b>32.</b> WhatsApp challenges India&rsquo;s SIM-binding rules <span class="s">&mdash; Utkal Press</span></div>
-        <div class="brief"><b>33.</b> US court lets Trump&rsquo;s $10B defamation suit against BBC proceed <span class="s">&mdash; Court report</span></div>
-        <div class="brief"><b>34.</b> M5.6 quake southeast of Easter Island, no tsunami threat <span class="s">&mdash; USGS via Watchers</span></div>
-        <div class="brief"><b>35.</b> Swiss court sentences ex-Belarus special forces officer <span class="s">&mdash; World feed</span></div>
+        <div class="brief"><b>33.</b> Trump $10B defamation suit vs BBC proceeds <span class="s">&mdash; Court report</span></div>
+        <div class="brief"><b>34.</b> M5.6 quake SE of Easter Island, no tsunami threat <span class="s">&mdash; USGS</span></div>
+        <div class="brief"><b>35.</b> Swiss court sentences ex-Belarus officer <span class="s">&mdash; World feed</span></div>
         <div class="brief"><b>36.</b> An-26 plane crashes in eastern Libya <span class="s">&mdash; World feed</span></div>
       </div>
       <div class="bcol">
-        <div class="brief"><b>37.</b> South Korea extends AI cheating exam ban to 10 years <span class="s">&mdash; World feed</span></div>
-        <div class="brief"><b>38.</b> Delimitation Bill: Rajya Sabha adjourned till 11 am <span class="s">&mdash; School Assembly / Utkal</span></div>
+        <div class="brief"><b>37.</b> South Korea extends AI exam-cheating ban to 10 years <span class="s">&mdash; World feed</span></div>
+        <div class="brief"><b>38.</b> Delimitation Bill: Rajya Sabha adjourned <span class="s">&mdash; Utkal Press</span></div>
         <div class="brief"><b>39.</b> India&ndash;New Zealand 2nd Test ends in draw <span class="s">&mdash; India news</span></div>
-        <div class="brief"><b>40.</b> Direct India&ndash;Taiwan flights resume; Hornbill Festival opens <span class="s">&mdash; India news</span></div>
-        <div class="brief"><b>41.</b> Kelsea Ballerini apologises to ex-husband&rsquo;s girlfriend <span class="s">&mdash; Just Jared</span></div>
-        <div class="brief"><b>42.</b> The Voice Season 30 reveals Top 6 after TikTok Night <span class="s">&mdash; AceShowbiz</span></div>
+        <div class="brief"><b>40.</b> India&ndash;Taiwan flights resume; Hornbill opens <span class="s">&mdash; India news</span></div>
+        <div class="brief"><b>41.</b> Ballerini apologises to ex-husband&rsquo;s girlfriend <span class="s">&mdash; Just Jared</span></div>
+        <div class="brief"><b>42.</b> The Voice S30 reveals Top 6 after TikTok Night <span class="s">&mdash; AceShowbiz</span></div>
         <div class="brief"><b>43.</b> Christmas albums flood Billboard 200 top 10 <span class="s">&mdash; AceShowbiz</span></div>
-        <div class="brief"><b>44.</b> Silver soup dish sells for almost $16 million at auction <span class="s">&mdash; World feed</span></div>
-        <div class="brief"><b>45.</b> International Day of Persons with Disabilities observed Dec 3 <span class="s">&mdash; Current affairs</span></div>
-        <div class="brief"><b>46.</b> Central Africa journalist granted asylum in France <span class="s">&mdash; World feed</span></div>
+        <div class="brief"><b>44.</b> Silver soup dish sells for $16M at auction <span class="s">&mdash; World feed</span></div>
+        <div class="brief"><b>45.</b> Persons with Disabilities Day observed Dec 3 <span class="s">&mdash; Current affairs</span></div>
+        <div class="brief"><b>46.</b> Central African journalist wins asylum in France <span class="s">&mdash; World feed</span></div>
         <div class="brief"><b>47.</b> SpaceX Q3 revenue jumps 161% to $14.58B <span class="s">&mdash; School Assembly</span></div>
       </div>
     </div>
